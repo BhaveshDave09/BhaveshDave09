@@ -82,7 +82,7 @@ I enjoy building modern, responsive, and user-friendly web applications while co
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="mailto:bhaveshdave7311@gmail.com">
+<a href="mailto:bhaveshdave731@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 </p>
@@ -118,8 +118,9 @@ If you like my work, consider giving a ⭐ to my repositories.
 </p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,100:0072FF&height=120&section=footer"/>
+## 🐍 CONTRIBUTION JOURNEY
 
-## 🐍 My GitHub Contributions
+<div align="center">
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" width="100%"/>
 
-![Snake animation](https://raw.githubusercontent.com/BhaveshDave09/BhaveshDave09/output/github-contribution-grid-snake.svg)
-
+</div>
